@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="347" viewBox="0 0 960 347" role="img" aria-labelledby="title description">
+<title id="title">Vitor Bernardo Batista — Developer Terminal</title>
+<desc id="description">VB ASCII art. Backend Software Engineer. Java and Spring Boot. Architecture and Applied AI. Building software.</desc>
+<defs><clipPath id="command"><rect x="57" y="63" width="120" height="30"><animate attributeName="width" from="0" to="120" dur=".65s" fill="freeze"/></rect></clipPath></defs>
+<rect x="1" y="1" width="958" height="345" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M13 2H947Q958 2 958 13V49H2V13Q2 2 13 2Z" fill="#161b22"/>
+<path d="M2 49H958" stroke="#30363d"/>
+<circle cx="24" cy="25" r="6" fill="#ff605c"/><circle cx="44" cy="25" r="6" fill="#ffbd44"/><circle cx="64" cy="25" r="6" fill="#00ca4e"/>
+<text x="480" y="30" font-family="monospace" text-anchor="middle" font-size="15" fill="#8b949e">vitorbnr@dev: ~</text>
+<g stroke="#8b949e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m909 19 6 6-6 6m11 0h11"/></g>
+<g font-family="monospace">
+<text x="28" y="85" fill="#71e5ab" font-size="21">&#x276F;</text>
+<text x="57" y="85" fill="#71e5ab" font-size="19" clip-path="url(#command)">whoami</text>
+<g xml:space="preserve" fill="#58a6ff" font-size="25" font-weight="bold">
+<text x="30" y="125">██╗   ██╗██████╗</text>
+<text x="30" y="153">██║   ██║██╔══██╗</text>
+<text x="30" y="181">██║   ██║██████╔╝</text>
+<text x="30" y="209">╚██╗ ██╔╝██╔══██╗</text>
+<text x="30" y="237"> ╚████╔╝ ██████╔╝</text>
+<text x="30" y="265">  ╚═══╝  ╚═════╝</text>
+</g>
+<text x="405" y="125" font-size="23" font-weight="bold" fill="#f0f6fc">Vitor Bernardo Batista</text>
+<path d="M405 140H925" stroke="#30363d"/>
+<text x="405" y="174" font-size="18" fill="#79c0ff">Role:</text><text x="509" y="174" font-size="18" fill="#c9d1d9">Backend Software Engineer</text>
+<text x="405" y="206" font-size="18" fill="#79c0ff">Core:</text><text x="509" y="206" font-size="18" fill="#c9d1d9">Java / Spring Boot</text>
+<text x="405" y="238" font-size="18" fill="#79c0ff">Focus:</text><text x="509" y="238" font-size="18" fill="#c9d1d9">Architecture &amp; Applied AI</text>
+<text x="405" y="270" font-size="18" fill="#79c0ff">Status:</text><text x="509" y="270" font-size="18" fill="#c9d1d9">Building software</text>
+<text x="28" y="320" fill="#71e5ab" font-size="21">&#x276F;</text><rect x="55" y="303" width="11" height="20" rx="1" fill="#71e5ab"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.49;.5;.99;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g></svg>

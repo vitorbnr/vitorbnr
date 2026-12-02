@@ -1,62 +1,84 @@
 <div align="center">
-  <h1>Olá, eu sou o Vitor! 👋</h1>
-  <p>
-    <strong>Software Developer</strong><br>
-  </p>
- 
----
+  <img src="assets/developer-terminal.svg" width="100%" alt="Vitor Bernardo Batista — Backend Software Engineer. Java / Spring Boot. Architecture &amp; Applied AI."/>
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/vitorbernardobatista/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=58a6ff"/></a>
+  <a href="https://vitorbernardo.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
+  <a href="mailto:vitorbernardotech@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&amp;logo=gmail&amp;logoColor=71e5ab"/></a>
+</div>
 
-## 🚀 Sobre mim
+## ❯ What I'm building
 
-Graduado em **Análise e Desenvolvimento de Sistemas**, meu foco é construir aplicações que façam sentido. Gosto de entender a arquitetura por trás do que estou criando, garantindo que o software seja robusto por dentro e fluido por fora.
+I'm a Systems Analyst and Backend Software Engineer building end-to-end software solutions, from architecture and business logic to deployment and production support.
 
-Atualmente, venho buscando expandir meu horizonte para o **Full-Stack**, equilibrando a lógica pesada do Back-end com interfaces modernas e intuitivas no Front-end. Se o desafio envolve otimização e novas tecnologias, eu tô dentro.
+> **`❯ cat current_project.md`**
+>
+> **Legal Management Platform**
+>
+> Designing, developing and maintaining a proprietary legal management platform from scratch.
+>
+> `Backend` · `Architecture` · `Security` · `Integrations` · `Cloud` · `Applied AI`
+>
+> <sub>Professional project · Private codebase</sub>
 
----
+## ❯ Tech stack
 
-## 🛠️ Stack
+**Backend & Data**
 
-### ⚙️ Core & Back-end
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+<div>
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,rabbitmq&amp;theme=dark&amp;perline=6" alt="Java, Spring, PostgreSQL, MySQL, MongoDB and RabbitMQ"/>
+</div>
 
-### 🎨 Visual & Front-end (Aprendendo)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+**Infrastructure & Development**
 
-### 🔧 Tools & Essentials
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<div>
+  <img src="https://skillicons.dev/icons?i=docker,linux,aws,ts,react,git,cloudflare&amp;theme=dark&amp;perline=7" alt="Docker, Linux, AWS, TypeScript, React, Git and Cloudflare"/>
+</div>
 
----
+## ❯ Current focus
 
-## 🌱 O que estou aprontando agora?
+`❯ cat focus.yaml`
 
-* 🏗️ **Arquitetura:** Estudando como desacoplar sistemas e trabalhar com mensageria e microsserviços.
-* ☁️ **Cloud:** Explorando o ecossistema AWS para colocar tudo pra rodar de forma escalável.
-* ⚡ **Performance:** Sempre buscando formas de deixar o código mais limpo e rápido.
+```yaml
+backend_engineering:
+  - Advanced Java
+  - API design & security
+  - Performance & scalability
 
----
+software_architecture:
+  - System design
+  - Distributed systems
+  - Event-driven architecture
 
-## 🤝 Entre em contato, vamos conversar!
+applied_ai:
+  - LLM integration
+  - AI agents & automation
+  - AI-assisted software engineering
+```
 
-Seja para trocar uma ideia sobre tecnologia, discutir um projeto ou apenas fazer networking, sinta-se à vontade para me chamar:
+## ❯ Selected repositories
 
-<a href="https://linkedin.com/in/vitorbernardobatista" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:vitorbernardotech@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+| Repository | Description |
+| :--- | :--- |
+| [**wallet**](https://github.com/vitorbnr/wallet) | Digital wallet API with transactional consistency and business rules.<br/><sub>Java · Spring Boot · PostgreSQL</sub> |
+| [**logi_notify**](https://github.com/vitorbnr/logi_notify) | Event-driven messaging and asynchronous notifications.<br/><sub>Java · Spring Boot · RabbitMQ</sub> |
+| [**dock-url**](https://github.com/vitorbnr/dock-url) | URL shortening, Base62 encoding and asynchronous analytics.<br/><sub>Java · Spring Boot · Flyway</sub> |
+| [**evngest**](https://github.com/vitorbnr/evngest) | Event management, authentication and API security.<br/><sub>Java · Spring Security · JWT</sub> |
+
+## ❯ GitHub activity
+
+<div align="center">
+  <a href="https://github.com/vitorbnr?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=vitorbnr&amp;bg_color=0d1117&amp;color=8b949e&amp;line=39d353&amp;point=71e5ab&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity for vitorbnr"/></a>
+</div>
+
+<div align="center">
+  <sub><a href="https://github.com/vitorbnr?tab=overview">View contribution history</a></sub>
 </div>
 
 ---
 
-<p align="center">
-  <em>"O código é apenas o meio. O objetivo é a solução."</em>
-</p>
+```console
+❯ echo $PHILOSOPHY
+"The code is the means. The solution is the goal."
+
+❯ ./keep_building.sh
+```
