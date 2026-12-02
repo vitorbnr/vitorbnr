@@ -1,47 +1,62 @@
 <div align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Vitor Bernardo — Backend by choice. Engineer by mindset. Java &amp; Spring Boot, Architecture, Cloud and Applied AI."/>
-  <br/><br/>
-  <a href="https://linkedin.com/in/vitorbernardobatista"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-252039?style=for-the-badge&amp;logo=linkedin&amp;logoColor=c4b5fd"/></a>
-  <a href="https://vitorbernardo.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-252039?style=for-the-badge&amp;logo=vercel&amp;logoColor=c4b5fd"/></a>
-  <a href="mailto:vitorbernardotech@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-252039?style=for-the-badge&amp;logo=gmail&amp;logoColor=c4b5fd"/></a>
-  <br/><br/>
-  <img src="assets/engineering-flow.svg" width="100%" alt="Sobre mim: Analista de Sistemas com foco em backend, responsável pelo desenvolvimento integral de uma plataforma jurídica. Stack: Java, Spring, PostgreSQL, Docker, Linux, TypeScript, RabbitMQ e Git. Foco atual: IA aplicada e engenharia de software."/>
+  <h1>Olá, eu sou o Vitor! 👋</h1>
+  <p>
+    <strong>Software Developer</strong><br>
+  </p>
+ 
+---
+
+## 🚀 Sobre mim
+
+Graduado em **Análise e Desenvolvimento de Sistemas**, meu foco é construir aplicações que façam sentido. Gosto de entender a arquitetura por trás do que estou criando, garantindo que o software seja robusto por dentro e fluido por fora.
+
+Atualmente, venho buscando expandir meu horizonte para o **Full-Stack**, equilibrando a lógica pesada do Back-end com interfaces modernas e intuitivas no Front-end. Se o desafio envolve otimização e novas tecnologias, eu tô dentro.
+
+---
+
+## 🛠️ Stack
+
+### ⚙️ Core & Back-end
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Postgres](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+
+### 🎨 Visual & Front-end (Aprendendo)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+
+### 🔧 Tools & Essentials
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+## 🌱 O que estou aprontando agora?
+
+* 🏗️ **Arquitetura:** Estudando como desacoplar sistemas e trabalhar com mensageria e microsserviços.
+* ☁️ **Cloud:** Explorando o ecossistema AWS para colocar tudo pra rodar de forma escalável.
+* ⚡ **Performance:** Sempre buscando formas de deixar o código mais limpo e rápido.
+
+---
+
+## 🤝 Entre em contato, vamos conversar!
+
+Seja para trocar uma ideia sobre tecnologia, discutir um projeto ou apenas fazer networking, sinta-se à vontade para me chamar:
+
+<a href="https://linkedin.com/in/vitorbernardobatista" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:vitorbernardotech@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </div>
 
-## Selected work
+---
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/vitorbnr/wallet"><img src="assets/project-wallet.svg" width="100%" alt="Wallet — Financial Backend"/></a></td>
-<td width="50%"><a href="https://github.com/vitorbnr/logi_notify"><img src="assets/project-logi.svg" width="100%" alt="LogiNotify — Event-driven Systems"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/vitorbnr/dock-url"><img src="assets/project-dock.svg" width="100%" alt="Dock URL — Async and Performance"/></a></td>
-<td><a href="https://github.com/vitorbnr/evngest"><img src="assets/project-evn.svg" width="100%" alt="EvnGest — Security and APIs"/></a></td>
-</tr>
-</table>
-
-## Consistency over hype.
-
-<div align="center">
-  <a href="https://github.com/vitorbnr?tab=overview"><img width="100%" alt="Atividade pública do GitHub — vitorbnr" src="https://github-readme-activity-graph.vercel.app/graph?username=vitorbnr&amp;bg_color=171c27&amp;color=b5b5fa&amp;line=8ccbbd&amp;point=c4b5fd&amp;area=true&amp;hide_border=true&amp;custom_title=GitHub%20Activity"/></a>
-</div>
-
-<details>
-<summary>More about my work &amp; technology</summary>
-
-Sou graduado em Análise e Desenvolvimento de Sistemas pela UNISA e atuo como Analista de Sistemas no segmento jurídico, com foco em desenvolvimento backend. Desenvolvi uma plataforma proprietária de gestão jurídica e operacional do zero, assumindo responsabilidades de arquitetura, desenvolvimento, integrações, infraestrutura, segurança e sustentação.
-
-**Stack:** Java · Spring Boot · Spring Security · PostgreSQL · MySQL · MongoDB · RabbitMQ · Flyway · Docker · Linux · AWS · Cloudflare · TypeScript · Git · JUnit · Playwright · OpenAPI.
-
-**IA aplicada:** integração de LLMs, agentes e automação de processos, além do desenvolvimento assistido por IA com validação técnica.
-
-**Estudos atuais:** System Design, sistemas distribuídos, observabilidade, RAG e avaliações de modelos.
-
-</details>
-
-<br/>
-
-<div align="center">
-  <img src="assets/profile-footer.svg" width="100%" alt="Stay curious. Keep building. Engineering is a continuous process."/>
-</div>
+<p align="center">
+  <em>"O código é apenas o meio. O objetivo é a solução."</em>
+</p>
