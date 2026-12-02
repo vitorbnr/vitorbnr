@@ -66,13 +66,9 @@ applied_ai:
 
 ## ❯ GitHub activity
 
-<div align="center">
-  <a href="https://github.com/vitorbnr?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=vitorbnr&amp;bg_color=0d1117&amp;color=8b949e&amp;line=39d353&amp;point=71e5ab&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity for vitorbnr"/></a>
-</div>
+Explore my latest commits and contribution history in the native GitHub contribution calendar below this README.
 
-<div align="center">
-  <sub><a href="https://github.com/vitorbnr?tab=overview">View contribution history</a></sub>
-</div>
+[View contribution history](https://github.com/vitorbnr?tab=overview#contribution-activity)
 
 ---
 
