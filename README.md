@@ -64,14 +64,6 @@ applied_ai:
 | [**dock-url**](https://github.com/vitorbnr/dock-url) | URL shortening, Base62 encoding and asynchronous analytics.<br/><sub>Java · Spring Boot · Flyway</sub> |
 | [**evngest**](https://github.com/vitorbnr/evngest) | Event management, authentication and API security.<br/><sub>Java · Spring Security · JWT</sub> |
 
-## ❯ GitHub activity
-
-<div align="center">
-  <a href="https://github.com/vitorbnr?tab=overview"><img src="assets/public-commit-activity.svg" width="100%" alt="84 authored commits across 11 public repositories, as of December 2, 2026"/></a>
-  <br/>
-  <sub>Public commits on default branches · <a href="https://github.com/vitorbnr?tab=overview#contribution-activity">View full contribution history</a></sub>
-</div>
-
 ---
 
 ```console
