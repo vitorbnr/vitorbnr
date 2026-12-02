@@ -66,9 +66,11 @@ applied_ai:
 
 ## ❯ GitHub activity
 
-Explore my latest commits and contribution history in the native GitHub contribution calendar below this README.
-
-[View contribution history](https://github.com/vitorbnr?tab=overview#contribution-activity)
+<div align="center">
+  <a href="https://github.com/vitorbnr?tab=overview"><img src="assets/public-commit-activity.svg" width="100%" alt="84 authored commits across 11 public repositories, as of December 2, 2026"/></a>
+  <br/>
+  <sub>Public commits on default branches · <a href="https://github.com/vitorbnr?tab=overview#contribution-activity">View full contribution history</a></sub>
+</div>
 
 ---
 
