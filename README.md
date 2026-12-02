@@ -55,15 +55,6 @@ applied_ai:
   - AI-assisted software engineering
 ```
 
-## ❯ Selected repositories
-
-| Repository | Description |
-| :--- | :--- |
-| [**wallet**](https://github.com/vitorbnr/wallet) | Digital wallet API with transactional consistency and business rules.<br/><sub>Java · Spring Boot · PostgreSQL</sub> |
-| [**logi_notify**](https://github.com/vitorbnr/logi_notify) | Event-driven messaging and asynchronous notifications.<br/><sub>Java · Spring Boot · RabbitMQ</sub> |
-| [**dock-url**](https://github.com/vitorbnr/dock-url) | URL shortening, Base62 encoding and asynchronous analytics.<br/><sub>Java · Spring Boot · Flyway</sub> |
-| [**evngest**](https://github.com/vitorbnr/evngest) | Event management, authentication and API security.<br/><sub>Java · Spring Security · JWT</sub> |
-
 ---
 
 ```console
